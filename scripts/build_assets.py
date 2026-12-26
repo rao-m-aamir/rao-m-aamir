@@ -24,7 +24,6 @@ CARD_ROWS = [  # (label, value). A blank label continues the group above. None -
     ('MAIN QUEST', '???'),
     ('GUILD',      'HEAD OF VENTURES & PRODUCT'),
     ('',           'LAUNCH @ AFRIUM'),
-    ('',           'SOCIAL MEDIA LEAD @ DEVCORE'),
     ('STACK',      'C++  KOTLIN  PHP  JS  SQL'),
     ('PATHS',      'SOFTWARE · AI · PRODUCT'),
     ('',           'CREATIVE WORK · COMMUNITY'),
