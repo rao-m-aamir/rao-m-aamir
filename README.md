@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/character-sheet.svg" alt="Character sheet. Muhammad Aamir Saifi (Rao), Computer Science student at the Institute of Space Technology. Head of Ventures and Product Launch at AFRIUM, Social Media Lead at DevCore. National Finalist, BanoQabil x Alibaba AI Hackathon. Runner-up at MasterCode, IST. Drawn to AI-led development, visual direction, civic tech, social media and marketing." width="100%">
+  <img src="./assets/character-sheet.svg" alt="Character sheet. Muhammad Aamir Saifi (Rao), Computer Science student at the Institute of Space Technology. Head of Ventures and Product Launch at AFRIUM. National Finalist, BanoQabil x Alibaba AI Hackathon. Runner-up at MasterCode, IST. Drawn to AI-led development, visual direction, civic tech, social media and marketing." width="100%">
 </p>
 
 Hey, I'm **Rao**. A Computer Science student at the Institute of Space Technology with an inconvenient tendency to become interested in things, which has taken me through software, Android, AI, web products, competitive programming, creative work and community. I like turning "what if?" into something you can actually use.
@@ -18,6 +18,7 @@ I'm still figuring out whether these paths lead to a main quest. Until then, I'm
 |:---:|---|---|---|
 | `001` | **<a href="https://github.com/M-Aamir-Rao/Ustad-e-Karigar" target="_blank" rel="noopener noreferrer">Ustad-e-Karigar</a>** | 📱 Android app<br>🤖 AI<br>🏆 National Finalist | A digital *ustad* for the real world, helping Pakistani repair workers and households diagnose problems, learn and keep track of their work. Describe an appliance fault by text, voice or photo and get structured **Gemini** answers with follow-up questions, tools, steps and warnings, double-checked by a separate rule-based **safety layer**. Works in English, Roman Urdu and Urdu (RTL + Nastaliq), with lessons and repair history stored on-device in **Room**. Built with **Kotlin** and **Jetpack Compose** for the BanoQabil x Alibaba AI Hackathon, where it made the **national finals**. |
 | `002` | **<a href="https://github.com/M-Aamir-Rao/MeadowAndWood" target="_blank" rel="noopener noreferrer">Meadow & Wood</a>** | 🌐 Web app<br>🗄️ Databases | A quieter kind of storefront: cottagecore furniture meets a practical sales and inventory management system. A public catalogue driven by **MySQL**, admin CRUD for inventory, recorded sales that update stock automatically, and session-based admin and customer roles with registration and expiring password-reset tokens. **PHP**, **MySQL**, JavaScript and CSS, built with Fatima Asad and Abdullah Khan Niazi. |
+| `003` | **Aerion** | 🚧 Active project | A new side quest currently in progress. |
 
 <br>
 
@@ -26,7 +27,6 @@ I'm still figuring out whether these paths lead to a main quest. Until then, I'm
 - 🧭 Hunting for the **main quest**. The side quests are going well in the meantime
 - 🧪 Cooking up design experiments, tiny programs and visual studies for the *Side Paths* shelf of my portfolio
 - 🚀 Leading ventures and product launches at **AFRIUM**
-- 📣 Running social media and marketing at **DevCore**
 - 🤖 Wandering toward AI-led development, visual direction and civic tech
 
 <br>
